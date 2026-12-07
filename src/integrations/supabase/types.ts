@@ -26,6 +26,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string | null
           created_at?: string
@@ -56,16 +57,17 @@ export type Database = {
           hash: string
           id: number
           kind: string
-          meta: Json
+          meta: NonNullable<Json>
           prev_hash: string
           ts: string
         }
+        ComputedFields: never
         Insert: {
           actor_id?: string | null
           hash: string
           id?: number
           kind: string
-          meta?: Json
+          meta?: NonNullable<Json>
           prev_hash: string
           ts?: string
         }
@@ -74,7 +76,7 @@ export type Database = {
           hash?: string
           id?: number
           kind?: string
-          meta?: Json
+          meta?: NonNullable<Json>
           prev_hash?: string
           ts?: string
         }
@@ -92,6 +94,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           end_date?: string | null
@@ -123,16 +126,17 @@ export type Database = {
           from_user: string
           id: string
           kind: string
-          payload: Json
+          payload: NonNullable<Json>
           to_user: string
         }
+        ComputedFields: never
         Insert: {
           call_id: string
           created_at?: string
           from_user: string
           id?: string
           kind: string
-          payload: Json
+          payload: NonNullable<Json>
           to_user: string
         }
         Update: {
@@ -141,7 +145,7 @@ export type Database = {
           from_user?: string
           id?: string
           kind?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           to_user?: string
         }
         Relationships: [
@@ -164,6 +168,7 @@ export type Database = {
           started_at: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           callee_id: string
           caller_id: string
@@ -196,6 +201,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           exp: string
@@ -233,6 +239,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           budget?: number | null
           color?: string
@@ -268,6 +275,7 @@ export type Database = {
           to_user: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           from_user: string
@@ -299,6 +307,7 @@ export type Database = {
           user_id: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           confirmed?: boolean
           contact_user_id?: string | null
@@ -335,6 +344,7 @@ export type Database = {
           user_a: string
           user_b: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           disappearing_seconds?: number | null
@@ -370,6 +380,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           active?: boolean
@@ -410,6 +421,7 @@ export type Database = {
           user_id: string
           wallet_uid: string
         }
+        ComputedFields: never
         Insert: {
           balance?: number
           created_at?: string
@@ -438,6 +450,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           identity_key: string
@@ -461,6 +474,7 @@ export type Database = {
           public_key: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           key_id: number
@@ -483,6 +497,7 @@ export type Database = {
           signature: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           key_id: number
@@ -506,6 +521,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           group_id: string
           joined_at?: string
@@ -539,6 +555,7 @@ export type Database = {
           owner_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -577,6 +594,7 @@ export type Database = {
           sender_id: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           ciphertext: string
           conversation_id?: string | null
@@ -639,6 +657,7 @@ export type Database = {
           updated_at: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           cover_url?: string | null
@@ -674,15 +693,16 @@ export type Database = {
           created_at: string
           device: string | null
           id: string
-          subscription: Json
+          subscription: NonNullable<Json>
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device?: string | null
           id?: string
-          subscription: Json
+          subscription: NonNullable<Json>
           updated_at?: string
           user_id: string
         }
@@ -690,7 +710,7 @@ export type Database = {
           created_at?: string
           device?: string | null
           id?: string
-          subscription?: Json
+          subscription?: NonNullable<Json>
           updated_at?: string
           user_id?: string
         }
@@ -718,13 +738,14 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           account_id?: string | null
           amt: number
           cat: string
           created_at?: string
           date: string
-          has_receipt?: boolean | null
+          has_receipt?: never
           ibg?: string | null
           ic?: string | null
           icon?: string
@@ -745,7 +766,7 @@ export type Database = {
           cat?: string
           created_at?: string
           date?: string
-          has_receipt?: boolean | null
+          has_receipt?: never
           ibg?: string | null
           ic?: string | null
           icon?: string
@@ -764,35 +785,36 @@ export type Database = {
       }
       user_state: {
         Row: {
-          accounts: Json
-          budgets: Json
-          cards: Json
+          accounts: NonNullable<Json>
+          budgets: NonNullable<Json>
+          cards: NonNullable<Json>
           created_at: string
-          expense_cats: Json
-          income_cats: Json
-          settings: Json
+          expense_cats: NonNullable<Json>
+          income_cats: NonNullable<Json>
+          settings: NonNullable<Json>
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          accounts?: Json
-          budgets?: Json
-          cards?: Json
+          accounts?: NonNullable<Json>
+          budgets?: NonNullable<Json>
+          cards?: NonNullable<Json>
           created_at?: string
-          expense_cats?: Json
-          income_cats?: Json
-          settings?: Json
+          expense_cats?: NonNullable<Json>
+          income_cats?: NonNullable<Json>
+          settings?: NonNullable<Json>
           updated_at?: string
           user_id: string
         }
         Update: {
-          accounts?: Json
-          budgets?: Json
-          cards?: Json
+          accounts?: NonNullable<Json>
+          budgets?: NonNullable<Json>
+          cards?: NonNullable<Json>
           created_at?: string
-          expense_cats?: Json
-          income_cats?: Json
-          settings?: Json
+          expense_cats?: NonNullable<Json>
+          income_cats?: NonNullable<Json>
+          settings?: NonNullable<Json>
           updated_at?: string
           user_id?: string
         }
@@ -808,6 +830,7 @@ export type Database = {
           note: string | null
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           country?: string | null
           created_at?: string
@@ -838,6 +861,7 @@ export type Database = {
           id: string | null
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           cover_url?: string | null
@@ -905,7 +929,7 @@ export type Database = {
           signed_prekey_signature: string
         }[]
       }
-      gen_wallet_uid: { Args: never; Returns: string }
+      gen_wallet_uid: { Args: Record<PropertyKey, never>; Returns: string }
       get_contact_full_profile: {
         Args: { p_user_id: string }
         Returns: {
@@ -919,9 +943,9 @@ export type Database = {
           username: string
         }[]
       }
-      get_my_pin_hash: { Args: never; Returns: string }
+      get_my_pin_hash: { Args: Record<PropertyKey, never>; Returns: string }
       get_my_profile: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string
           cover_url: string
@@ -967,7 +991,7 @@ export type Database = {
         Returns: boolean
       }
       list_contact_requests: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string
           created_at: string
@@ -981,7 +1005,7 @@ export type Database = {
         }[]
       }
       list_my_groups: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           avatar_url: string
           id: string
@@ -1000,7 +1024,7 @@ export type Database = {
         Args: { p_conversation_id: string }
         Returns: undefined
       }
-      my_prekey_count: { Args: never; Returns: number }
+      my_prekey_count: { Args: Record<PropertyKey, never>; Returns: number }
       publish_prekey_bundle: {
         Args: {
           p_identity_key: string
