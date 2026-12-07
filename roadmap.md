@@ -9,4 +9,5 @@
 - [x] 7. Receipt scans read into text (stored + shown in record); all 43 stored receipts re-scanned
 - [x] 8. Real chat screen replaces the illustrated chat slide
 - [ ] 9. Waitlist invite emails — nothing to send (waitlist empty); bulk invites need a marketing email service, not app emails
-- [ ] 10. Implement the wallet phase with spendl.money — confirm provider API/auth details before live financial actions
+- [ ] 10. Connect the real spendl.money wallet API so wallet balances and transactions load from the provider
+- [ ] 11. Build real chat-phase pages instead of the current demo/placeholder views
